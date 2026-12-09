@@ -7,7 +7,7 @@ st.set_page_config(page_title="KPI Dashboard", layout="wide")
 st.title("Store KPI Dashboard")
 
 # Load the data; parse_dates turns the text dates into real dates
-df = pd.read_csv("Dashboard.csv", parse_dates=["order_date"])
+df = pd.read_csv("data/orders.csv", parse_dates=["order_date"])
 
 # "Yesterday" = the latest date in the data
 yesterday = df["order_date"].max()
