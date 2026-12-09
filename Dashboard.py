@@ -114,7 +114,7 @@ if question:
 
     try:
         # The API key comes from the secrets, never from the code
-        client = client = genai.Client(
+        client = genai.Client(
             api_key=st.secrets["GEMINI_API_KEY"],
             http_options={"api_version": "v1beta"},  # same API version as in Google's example
         )
